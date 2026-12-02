@@ -10,8 +10,15 @@
       "items": [
         { "id": "coca", "name": "Coca-Cola", "price": 3.5 },
         { "id": "eau", "name": "Eau plate", "price": 2.5 },
-        { "id": "jus", "name": "Jus d'orange", "price": 4 }
-      ]
+        { "id": "jus", "name": "Jus d'orange", "price": 4 },
+        { "id": "limonade", "name": "Limonade", "price": 3 },
+        { "id": "ice-tea", "name": "Ice Tea", "price": 3.5 },
+        { "id": "sprite", "name": "Sprite", "price": 3.5 },
+        { "id": "fanta", "name": "Fanta", "price": 3.5 },
+        { "id": "perrier", "name": "Perrier", "price": 3.5 },
+        { "id": "orangina", "name": "Orangina", "price": 3.5 },
+        { "id": "schweppes", "name": "Schweppes", "price": 3.5 },
+        { "id": "tonic", "name": "Tonic", "price": 3.5 }]
     },
     {
       "id": "biere",

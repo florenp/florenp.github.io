@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffaf2">
+  <title>Prise de commande</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <nav class="tabs" id="tabs" aria-label="Catégories"></nav>
+  </header>
+  <main>
+    <div class="grid" id="items"></div>
+  </main>
+
+  <div class="cart-bar">
+    <div class="cart-summary">
+      <button class="reset" id="reset" aria-label="Réinitialiser la commande" title="Réinitialiser">↺</button>
+      <button class="cart-button" id="open-cart"><span id="cart-count">0 article</span><span id="cart-total">0,00 €</span></button>
+    </div>
+  </div>
+
+  <dialog id="cart-dialog">
+    <div class="dialog-header"><h2>Commande</h2><button class="close" id="close-cart" aria-label="Fermer">×</button></div>
+    <div class="cart-list" id="cart-list"></div>
+    <div class="dialog-total"><span>Total</span><span id="dialog-total">0,00 €</span></div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>

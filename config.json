@@ -1,0 +1,35 @@
+{
+  "pageTitle": "Ma prise de commande",
+  "currency": "EUR",
+  "locale": "fr-FR",
+  "categories": [
+    {
+      "id": "softs",
+      "name": "Softs",
+      "emoji": "🥤",
+      "items": [
+        { "id": "coca", "name": "Coca-Cola", "price": 3.5 },
+        { "id": "eau", "name": "Eau plate", "price": 2.5 },
+        { "id": "jus", "name": "Jus d'orange", "price": 4 }
+      ]
+    },
+    {
+      "id": "biere",
+      "name": "Bières",
+      "emoji": "🍺",
+      "items": [
+        { "id": "pression", "name": "Bière pression", "price": 5 },
+        { "id": "bouteille", "name": "Bière bouteille", "price": 4.5 }
+      ]
+    },
+    {
+      "id": "cocktails",
+      "name": "Cocktails",
+      "emoji": "🍹",
+      "items": [
+        { "id": "mojito", "name": "Mojito", "price": 8 },
+        { "id": "spritz", "name": "Spritz", "price": 7.5 }
+      ]
+    }
+  ]
+}
